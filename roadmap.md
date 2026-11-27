@@ -1,0 +1,1 @@
+- [ ] Update MailMind’s GitHub link to the provided repository and verify it opens in a new tab.
