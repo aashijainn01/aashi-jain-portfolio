@@ -305,8 +305,16 @@ function ProjectCard({ p }: { p: (typeof projects)[number] }) {
         <p className="mt-2 line-clamp-3 text-sm text-muted-foreground">{p.desc}</p>
         <div className="mt-4 flex flex-wrap gap-1.5">{p.tags.map((t) => <span key={t} className="rounded-full bg-accent px-2.5 py-0.5 font-mono text-[10px]">{t}</span>)}</div>
         <div className="mt-auto flex items-center justify-between border-t pt-4 text-sm">
-          <span className="flex items-center gap-1.5 text-muted-foreground/60" title="Live demo coming soon"><ExternalLink className="h-4 w-4" /> Live Demo</span>
-          <a href={p.github} target="_blank" rel="noreferrer" className="flex items-center gap-1.5 font-semibold transition-colors hover:text-accent2"><GithubIcon className="h-4 w-4" /> GitHub</a>
+          {p.github ? (
+            <span className="flex items-center gap-1.5 text-muted-foreground/60" title="Live demo coming soon"><ExternalLink className="h-4 w-4" /> Live Demo</span>
+          ) : (
+            <button type="button" disabled title="Live demo link not provided" className="flex items-center gap-1.5 border-0 bg-transparent p-0 text-muted-foreground/60 disabled:cursor-not-allowed"><ExternalLink className="h-4 w-4" /> Live Demo</button>
+          )}
+          {p.github ? (
+            <a href={p.github} target="_blank" rel="noreferrer" className="flex items-center gap-1.5 font-semibold transition-colors hover:text-accent2"><GithubIcon className="h-4 w-4" /> GitHub</a>
+          ) : (
+            <button type="button" disabled title="GitHub link not provided" className="flex items-center gap-1.5 border-0 bg-transparent p-0 text-muted-foreground/60 disabled:cursor-not-allowed"><GithubIcon className="h-4 w-4" /> GitHub</button>
+          )}
         </div>
       </div>
     </div>
@@ -410,7 +418,7 @@ export function Contact() {
     e.preventDefault();
     setState("sending");
     try {
-      const API_URL = import.meta.env.VITE_API_URL || "http://localhost:3001";
+      const API_URL = import.meta.env["VITE_API_URL"] || "http://localhost:3001";
       const response = await fetch(`${API_URL}/api/contact`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },

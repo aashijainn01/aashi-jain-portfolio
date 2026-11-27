@@ -3,6 +3,7 @@ import medisphereImage from "@/assets/medisphere.jpg";
 import propredictImage from "@/assets/propredict.jpg";
 import virtualMouseImage from "@/assets/virtual-mouse.jpg";
 import audioAgentImage from "@/assets/audio-agent.jpg";
+import mailmindImage from "@/assets/mailmind.jpg";
 
 export const projectImages: Record<string, { src: string; alt: string }> = {
   CodeSage: { src: codesageImage, alt: "AI code review illustrated with a laptop, magnifying lens and connected Git branches" },
@@ -10,6 +11,7 @@ export const projectImages: Record<string, { src: string; alt: string }> = {
   "ProPredict AI": { src: propredictImage, alt: "Modern house with property price charts and a location pin" },
   "AI Virtual Mouse": { src: virtualMouseImage, alt: "Hand gesture tracking controlling a glowing mouse pointer" },
   "Audio Customer Support Agent": { src: audioAgentImage, alt: "Customer support headset with an AI audio waveform" },
+  "MailMind – AI-Powered Gmail Reply Assistant": { src: mailmindImage, alt: "A laptop displaying a Gmail inbox beside an AI-generated reply panel in a Chrome extension" },
 };
 
 // All editable portfolio content lives here.
@@ -62,6 +64,7 @@ export const projects = [
   { title: "ProPredict AI", label: "AI & Spring Boot", cats: ["Spring Boot", "AI & ML"], featured: false, grad: ["oklch(0.66 0.22 354)", "oklch(0.72 0.17 50)"], github: "https://github.com/aashijainn01/ProPredict-AI", desc: "An AI-powered property analytics platform that predicts property prices using location data and ML models, with a loan recommendation engine and a full analytics dashboard.", tags: ["Java", "Spring Boot", "Hibernate", "MySQL", "REST APIs", "ML"] },
   { title: "AI Virtual Mouse", label: "AI & ML · Python", cats: ["AI & ML", "Python"], featured: false, grad: ["oklch(0.7 0.15 163)", "oklch(0.72 0.13 215)"], github: "https://github.com/aashijainn01/ai-virtual-mouse", desc: "A computer vision system enabling touchless cursor control using real-time hand gesture recognition via MediaPipe — redefining human-computer interaction without a physical mouse.", tags: ["Python", "OpenCV", "MediaPipe", "PyAutoGUI", "Computer Vision"] },
   { title: "Audio Customer Support Agent", label: "AI & ML · Python", cats: ["AI & ML", "Python"], featured: false, grad: ["oklch(0.5 0.22 300)", "oklch(0.66 0.22 354)"], github: "https://github.com/aashijainn01/audio-customer-support-agent", desc: "An intelligent voice-powered customer support agent that processes audio input, understands intent using AI, and delivers natural, context-aware spoken responses in real-time.", tags: ["Python", "AI", "Audio Processing", "NLP"] },
+  { title: "MailMind – AI-Powered Gmail Reply Assistant", label: "AI & Spring Boot", cats: ["Spring Boot", "AI & ML"], featured: false, grad: ["oklch(0.54 0.25 293)", "oklch(0.72 0.13 215)"], github: "", desc: "An AI-powered Gmail reply assistant built using a Chrome Extension and Spring Boot backend that generates context-aware email responses using Generative AI.", tags: ["Java", "Spring Boot", "Chrome Extension", "JavaScript", "REST APIs", "Generative AI", "LLM Integration"] },
 ];
 
 export const achievements = [
